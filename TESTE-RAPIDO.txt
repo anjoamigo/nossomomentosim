@@ -1,0 +1,8 @@
+1) npm install
+2) npm run dev
+3) Abrir http://localhost:3000/
+4) Enviar uma foto
+5) Conferir o Google Drive
+6) Abrir http://localhost:3000/?telao=1
+7) A foto deve aparecer
+8) Se tudo funcionar, npm run build
